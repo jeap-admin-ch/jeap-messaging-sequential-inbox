@@ -9,6 +9,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - update jeap-messaging from 19.46.0 to 19.46.1
 - Refactor `CertificateHelperTest` so that the lambdas passed to `assertThrows` contain a single invocation
+- update jeap-spring-boot-security-starter from 25.43.0 to 25.43.2
+- postgresql-aws-starter: fix Sonar code smell (empty methods) in the NullParameterRoundtripProbe test helper
 
 ## [22.42.0] - 2026-12-09
 
