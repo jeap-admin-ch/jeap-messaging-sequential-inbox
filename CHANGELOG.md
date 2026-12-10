@@ -20,6 +20,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   setting `spring.jdbc.getParameterType.ignore=true` (Spring does not detect the PostgreSQL driver behind the
   AWS JDBC Wrapper)
 - update jeap-spring-boot-vault-starter from 25.43.1 to 25.43.2
+- update jeap-spring-boot-security-starter from 25.43.2 to 25.44.0
 
 ## [22.42.0] - 2026-12-09
 
